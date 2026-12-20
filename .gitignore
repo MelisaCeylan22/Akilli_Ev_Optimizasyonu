@@ -1,0 +1,10 @@
+# MATLAB ve Simulink geçici dosyaları
+*.asv
+*.slxc
+slprj/
+codegen/
+
+# İşletim sistemi ve Office geçici dosyaları
+.DS_Store
+Thumbs.db
+~$*
